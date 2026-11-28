@@ -96,11 +96,9 @@ Packet capture requires a working TShark installation and a suitable loopback ca
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/cloud-application-traffic-analysis.git
+git clone https://github.com/sriyu06/cloud-application-traffic-analysis.git
 cd cloud-application-traffic-analysis
 ```
-
-Replace `<your-username>` with your GitHub username.
 
 ### 2. Create and activate a virtual environment
 
